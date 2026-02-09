@@ -2,7 +2,7 @@
 
 My name is Jefferson Doria (Jeff) 🧑🇧🇷
 
-I'm a FullStack Developer, Im study Front and BackEnd since 2020 💻
+I'm a Full Stack Developer. I've been studying Front-End since 2020 and Back-End since 2025 💻
 
 Always open to new challenges and ready to face changes.
 
