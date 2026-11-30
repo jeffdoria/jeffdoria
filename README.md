@@ -10,23 +10,23 @@
 
 I'm a product designer in São Paulo with 10+ years designing and building web interfaces.
 
-I came to design through the build side: IT apprentice, tech support, marketing, web design, then front-end and back-end code. Now I'm moving into Product Design full time.
+I came to design from the development side. I started as an IT apprentice, then worked in tech support, marketing and web design before writing front-end and back-end code. Now I'm moving into Product Design full time.
 
-Knowing how a screen gets built helps me design it, and it makes handoff and conversations with engineering easier.
+Knowing how a screen gets built helps me design it, and it makes handoffs and conversations with engineers easier.
 
 ### Skills
 
 I design in Figma: UI and prototypes, design systems and style guides, information architecture, accessibility (WCAG) and responsive layouts.
 
-I build with HTML, CSS/Sass, JavaScript, TypeScript, React, Next.js and Astro, and I've worked a lot with WordPress and PHP. Internal tools usually run on Google Apps Script. To check if something worked, I use Google Analytics, Lighthouse and A/B tests.
+I build with HTML, CSS/Sass, JavaScript, TypeScript, React, Next.js and Astro, and I've worked a lot with WordPress and PHP. My internal tools usually run on Google Apps Script. To measure results, I use Google Analytics, Lighthouse and A/B tests.
 
 ### Experience
 
 - 6+ years in higher education, working with marketing, content and engineering teams on institutional pages and digital products
 - Created style guides that document components, icon patterns and reusable SVGs
-- Trained professors to use a new research repository platform
-- Started in marketing, running email campaigns and A/B tests in direct contact with directors and CEOs
-- Postgrad in Software Engineering and AI Modern Architecture
+- Trained faculty on a new research repository platform
+- Started in marketing, running email campaigns and A/B tests and working directly with directors and CEOs
+- Graduate specialization in Software Engineering and Modern AI Architecture
 
 ### Now
 
@@ -55,7 +55,7 @@ Construo com HTML, CSS/Sass, JavaScript, TypeScript, React, Next.js e Astro, e t
 - Criei style guides documentando componentes, padrões de ícones e SVGs reutilizáveis
 - Treinei docentes para usar uma nova plataforma de repositório científico
 - Comecei no marketing, com campanhas de e-mail e testes A/B, em contato direto com diretores e CEOs
-- Pós em Software Engineering e IA Modern Architecture
+- Pós-graduação em Engenharia de Software e Arquitetura Moderna de IA
 
 ### Agora
 
