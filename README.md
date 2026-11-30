@@ -1,20 +1,10 @@
-<a href="https://jeffdoria.cc">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Jeff Doria, Product Design backed by Engineering and hands-on AI" src="./assets/banner-light.svg" width="100%">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Jeff Doria: Product Design backed by Engineering and hands-on AI." src="./assets/banner-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://jeffdoria.cc"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ojeffdoria/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.behance.net/ojeffdoria">Behance</a> &nbsp;·&nbsp;
-  <a href="https://dribbble.com/ojeffdoria">Dribbble</a> &nbsp;·&nbsp;
-  <a href="https://jeffdoria.cc/docs/cv-jefferson-doria-santos.pdf">Resume</a>
-</p>
-
-<br>
+[Portfolio](https://jeffdoria.cc) / [LinkedIn](https://www.linkedin.com/in/ojeffdoria/) / [Behance](https://www.behance.net/ojeffdoria) / [Dribbble](https://dribbble.com/ojeffdoria) / [Resume (PDF)](https://jeffdoria.cc/docs/cv-jefferson-doria-santos.pdf)
 
 ### About
 
@@ -22,35 +12,28 @@ I'm a product designer in São Paulo with 10+ years designing and building web i
 
 I came to design through the build side: IT apprentice, tech support, marketing, web design, then front-end and back-end code. Now I'm moving into Product Design full time.
 
-Knowing how a screen gets built helps me design it. I think about states, edge cases and build cost while I'm still in Figma.
+Knowing how a screen gets built helps me design it, and it makes handoff and conversations with engineering easier.
 
 ### Skills
 
-**Design**: UI and prototyping, design systems, UX and information architecture, accessibility (WCAG), responsive and mobile-first, handoff
+I design in Figma: UI and prototypes, design systems and style guides, information architecture, accessibility (WCAG) and responsive layouts.
 
-**Build**: HTML, CSS/Sass, JavaScript, TypeScript, React, Next.js, Astro, WordPress, PHP, Google Apps Script
+I build with HTML, CSS/Sass, JavaScript, TypeScript, React, Next.js and Astro, and I've worked a lot with WordPress and PHP. Internal tools usually run on Google Apps Script. To check if something worked, I use Google Analytics, Lighthouse and A/B tests.
 
-**Measure**: Google Analytics, Lighthouse, A/B testing, SEO
+### Experience
 
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,html,css,js,ts,react,nextjs,astro,wordpress,php,git&perline=11" height="40" alt="Figma, HTML, CSS, JavaScript, TypeScript, React, Next.js, Astro, WordPress, PHP, Git">
-</p>
-
-### How I work
-
-- **Close to the team.** 6+ years side by side with marketing, content and engineering.
-- **Quick to solve.** Practical fixes in day-to-day work, from layout bugs to small internal tools.
-- **Always learning.** Postgrad in Software Engineering and AI, and AI in my daily workflow.
-- **Leave it documented.** Style guides, notes and training so the team can keep going on its own.
+- 6+ years in higher education, working with marketing, content and engineering teams on institutional pages and digital products
+- Created style guides that document components, icon patterns and reusable SVGs
+- Trained professors to use a new research repository platform
+- Started in marketing, running email campaigns and A/B tests in direct contact with directors and CEOs
+- Postgrad in Software Engineering and AI Modern Architecture
 
 ### Now
 
-Open to **Product Design** and **Web Design** roles. Say hi at [hi@jeffdoria.cc](mailto:hi@jeffdoria.cc).
-
-<br>
+Open to Product Design and Web Design roles. Email me at [hi@jeffdoria.cc](mailto:hi@jeffdoria.cc).
 
 <details>
-<summary>🇧🇷 Ler em português</summary>
+<summary>Ler em português</summary>
 
 ### Sobre
 
@@ -58,25 +41,24 @@ Sou product designer em São Paulo, com mais de 10 anos desenhando e construindo
 
 Cheguei no design pelo lado de quem constrói: jovem aprendiz em TI, suporte, marketing, web design e depois código de front-end e back-end. Agora estou migrando de vez para Product Design.
 
-Saber como uma tela é construída me ajuda a desenhá-la. Penso em estados, casos de borda e custo de desenvolvimento ainda no Figma.
+Saber como uma tela é construída me ajuda a desenhá-la, e facilita o handoff e a conversa com o time de engenharia.
 
 ### Skills
 
-**Design**: UI e prototipação, design systems, UX e arquitetura de informação, acessibilidade (WCAG), mobile-first, handoff
+Desenho no Figma: UI e protótipos, design systems e style guides, arquitetura de informação, acessibilidade (WCAG) e layouts responsivos.
 
-**Código**: HTML, CSS/Sass, JavaScript, TypeScript, React, Next.js, Astro, WordPress, PHP, Google Apps Script
+Construo com HTML, CSS/Sass, JavaScript, TypeScript, React, Next.js e Astro, e tenho bastante estrada com WordPress e PHP. Ferramentas internas costumam rodar em Google Apps Script. Para saber se algo funcionou, uso Google Analytics, Lighthouse e testes A/B.
 
-**Métricas**: Google Analytics, Lighthouse, testes A/B, SEO
+### Experiência
 
-### Como eu trabalho
-
-- **Perto do time.** Mais de 6 anos lado a lado com marketing, conteúdo e engenharia.
-- **Resolvo rápido.** Soluções práticas no dia a dia, de bug de layout a pequenas ferramentas internas.
-- **Sempre estudando.** Pós em Engenharia de Software e IA, e IA no meu dia a dia.
-- **Deixo documentado.** Style guides, anotações e treinamentos para o time seguir com autonomia.
+- Mais de 6 anos no ensino superior, com times de marketing, conteúdo e engenharia, em páginas institucionais e produtos digitais
+- Criei style guides documentando componentes, padrões de ícones e SVGs reutilizáveis
+- Treinei docentes para usar uma nova plataforma de repositório científico
+- Comecei no marketing, com campanhas de e-mail e testes A/B, em contato direto com diretores e CEOs
+- Pós em Software Engineering e IA Modern Architecture
 
 ### Agora
 
-Aberto a vagas de **Product Design** e **Web Design**. Me chama em [hi@jeffdoria.cc](mailto:hi@jeffdoria.cc).
+Aberto a vagas de Product Design e Web Design. Me escreve em [hi@jeffdoria.cc](mailto:hi@jeffdoria.cc).
 
 </details>
